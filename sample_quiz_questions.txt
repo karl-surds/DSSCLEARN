@@ -1,0 +1,43 @@
+Sample Quiz Questions - Word Document Format
+
+1. What is the capital of France?
+A) Paris
+B) London
+C) Berlin
+D) Madrid
+Answer: A
+
+2. True or False: The sun rises in the east.
+Answer: True
+
+3. The capital of ___ is Paris.
+Answer: France
+
+4. Who wrote the novel '1984'?
+Answer: George Orwell
+
+5. Explain the concept of object-oriented programming.
+Answer: [Open-ended response]
+
+6. Fill in the blank: The largest planet in our solar system is ___.
+Answer: Jupiter
+
+7. What is the chemical symbol for gold?
+Answer: Au
+
+8. Describe the water cycle in detail.
+Answer: [Open-ended response]
+
+9. Which of the following are programming languages?
+A) JavaScript
+B) Python
+C) HTML
+D) CSS
+Answer: A, B
+
+10. What is 2 + 2?
+A) 3
+B) 4
+C) 5
+D) 6
+Answer: B

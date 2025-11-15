@@ -1,0 +1,41 @@
+Project Management Quiz Questions
+
+1. Which of the following is NOT a key attribute of a project?
+a. Temporary endeavor
+b. Unique product or result
+c. Continues indefinitely
+d. Has constraints
+Answer: c
+
+2. The PMI Talent Triangle consists of technical project management, leadership, and:
+a. Agile frameworks
+b. Strategic and business management
+c. Human resources
+d. Risk analysis
+Answer: b
+
+3. Which organizational structure often results in personnel reporting to multiple managers?
+a. Functional
+b. Project
+c. Matrix
+d. Circular
+Answer: c
+
+4. What is the capital of France?
+A) Paris
+B) London
+C) Berlin
+D) Madrid
+Answer: A
+
+5. True or False: The sun rises in the east.
+Answer: True
+
+6. The capital of ___ is Paris.
+Answer: France
+
+7. What is 2 + 2?
+Answer: 4
+
+8. Explain the concept of object-oriented programming.
+Answer: Object-oriented programming is a programming paradigm based on the concept of objects, which contain data and code.

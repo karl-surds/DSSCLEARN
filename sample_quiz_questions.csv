@@ -1,0 +1,11 @@
+question_text,question_type,options,correct_answer,points,explanation
+"What is the capital of France?","single_choice","Paris|London|Berlin|Madrid","A",1,"Paris is the capital and largest city of France."
+"True or False: The sun rises in the east.","true_false","","true",1,"The sun always rises in the east due to Earth's rotation."
+"What is 2 + 2?","single_choice","3|4|5|6","B",1,"Basic arithmetic: 2 + 2 = 4"
+"Which programming language is used for web development?","multiple_choice","JavaScript|Python|HTML|CSS","A,C,D",2,"JavaScript, HTML, and CSS are all used for web development."
+"Explain the concept of object-oriented programming.","essay","","",3,"This is an open-ended question that requires a detailed explanation."
+"The capital of ___ is Paris.","fill_blank","","France",1,"The blank should be filled with 'France'"
+"Who wrote the novel '1984'?","short_answer","","George Orwell",1,"George Orwell is the author of the dystopian novel '1984'"
+"Describe the water cycle in detail.","essay","","",2,"This requires a comprehensive explanation of evaporation, condensation, and precipitation"
+"Fill in the blank: The largest planet in our solar system is ___.","fill_blank","","Jupiter",1,"Jupiter is the largest planet in our solar system"
+"What is the chemical symbol for gold?","short_answer","","Au",1,"Au is the chemical symbol for gold from the Latin word 'aurum'"
